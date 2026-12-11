@@ -43,3 +43,7 @@ frontend/dist/
 .pytest_cache/
 .mypy_cache/
 .coverage
+
+# Large model training data
+model/X_norm.npy
+model/X_norm (1).npy
