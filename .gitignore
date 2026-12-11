@@ -9,7 +9,7 @@ venv/
 .venv/
 env/
 
-# Environment variables and secrets
+# Secrets
 .env
 .env.*
 !.env.example
@@ -25,36 +25,21 @@ Thumbs.db
 # Logs
 *.log
 
-# Databases and patient records
+# Local patient databases
 *.db
 *.sqlite
 *.sqlite3
 
-# Dataset files
-data/
-*.npy
-*.npz
+# Private patient data
+data/raw/
+data/private/
 
-# Generated RAG indexes
-# Add specific generated index directories here
-# after inspecting your project.
-
-# Model checkpoints
-# Add specific large model files here
 # Frontend dependencies
 frontend/node_modules/
 node_modules/
+frontend/dist/
 
-# Python dependencies/cache
-venv/
-.venv/
-__pycache__/
-
-# Secrets
-.env
-.env.*
-
-# Local databases and patient records
-*.db
-*.sqlite
-*.sqlite3
+# Python cache and testing
+.pytest_cache/
+.mypy_cache/
+.coverage
